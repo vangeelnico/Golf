@@ -5,7 +5,7 @@ compatibility_date = "2026-11-01"
 
 # Vul je GitHub Pages-domein in (zonder pad, zonder slash op het einde).
 [vars]
-ALLOWED_ORIGIN = "https://JOUW-GITHUB-NAAM.github.io"
+ALLOWED_ORIGIN = "https://vangeelnico.github.io"
 MAANDLIMIET = "450"
 MINUUTLIMIET = "8"
 # Optioneel: een contact voor de User-Agent, zoals GolfCore vraagt (bv. een website of alias-mail).
