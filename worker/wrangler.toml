@@ -1,0 +1,22 @@
+# Cloudflare Worker: GolfCore-proxy voor de golf-app (gratis plan).
+name = "golf-proxy"
+main = "src/index.js"
+compatibility_date = "2026-11-01"
+
+# Vul je GitHub Pages-domein in (zonder pad, zonder slash op het einde).
+[vars]
+ALLOWED_ORIGIN = "https://JOUW-GITHUB-NAAM.github.io"
+MAANDLIMIET = "450"
+MINUUTLIMIET = "8"
+# Optioneel: een contact voor de User-Agent, zoals GolfCore vraagt (bv. een website of alias-mail).
+CONTACT = ""
+
+# KV voor cache en teller. Maak hem aan met:  npx wrangler kv namespace create GOLF_KV
+# en vervang het id hieronder door wat wrangler teruggeeft.
+[[kv_namespaces]]
+binding = "GOLF_KV"
+id = "VERVANG_DOOR_KV_ID"
+
+# Secrets (NOOIT hier invullen):
+#   npx wrangler secret put GOLFCORE_KEY
+#   npx wrangler secret put APP_TOKEN

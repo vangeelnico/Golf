@@ -1,0 +1,7 @@
+# GolfCore-data mag niet publiek gedeeld worden (API-voorwaarden): nooit committen.
+seed/*.json
+node_modules/
+.wrangler/
+.dev.vars
+*.log
+.DS_Store
