@@ -15,7 +15,7 @@ CONTACT = ""
 # en vervang het id hieronder door wat wrangler teruggeeft.
 [[kv_namespaces]]
 binding = "GOLF_KV"
-id = "VERVANG_DOOR_KV_ID"
+id = "d62b55adc30f40e492e27f74b1fb8127"
 
 # Secrets (NOOIT hier invullen):
 #   npx wrangler secret put GOLFCORE_KEY
